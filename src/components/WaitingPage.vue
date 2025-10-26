@@ -154,7 +154,7 @@
         </div>
         <div class="notice-item">
           <span class="notice-bullet">★</span>
-          <span class="notice-text">待ち時間は来場者の平均体験時間をもとに計算されています。再計算時により、数分の変動がある場合があります。</span>
+          <span class="notice-text">待ち時間は来場者の平均体験時間をもとに計算されています。再計算によって数分の変動がある場合があります。</span>
         </div>
         <div class="notice-item">
           <span class="notice-bullet">★</span>
