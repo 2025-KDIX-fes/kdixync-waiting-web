@@ -45,7 +45,7 @@
         </div>
         <div class="notice-item">
           <span class="notice-bullet">★</span>
-          <span class="notice-text">QRコードには待ち時間確認ページへのリンクが含まれています。</span>
+          <span class="notice-text">受付で発行されたQRコードには待ち時間確認ページへのリンクが含まれています。そちらをスキャンしてアクセスしてください。</span>
         </div>
       </div>
     </div>
