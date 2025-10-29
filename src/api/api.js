@@ -2,7 +2,7 @@
 // 開発環境ではViteのプロキシを使用、本番環境では直接APIにアクセス
 const API_BASE_URL = import.meta.env.DEV 
   ? '/api/v1/public'  // Viteプロキシ経由
-  : 'https://dev.kdixync-api.kdixfes.com/api/v1/public'
+  : 'https://prod.kdixync-api.kdixfes.com/api/v1/public'
 
 /**
  * 現在の呼び出し番号を取得
